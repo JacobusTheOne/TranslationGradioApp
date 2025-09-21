@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Gradio runtime/cache
+gradio/
+gradio_cache/
+gradio_cached_examples/
+
+# Hugging Face / Transformers
+*.cache/
+huggingface/
+transformers/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+.idea/
+.vscode/
+*.swp
